@@ -70,9 +70,9 @@ document.getElementById("salary_form").addEventListener("submit", function(event
 
   const salary = calculateNetSalary(basicSalary, benefits);
 
-  document.getElementById("results").innerText = Gross Salary: ${salary.grossSalary}
-    nNSSF: ${salary.nssf}
-    nPAYE (Tax): ${salary.payee}
-    nNHIF: ${salary.nhif}
-    nNet Salary: ${salary.netSalary};
+  document.getElementById("results").innerText = Grosssalary; {salary.grossSalary}
+    NSSF: {salary.nssf}
+    PAYE (Tax) {salary.payee}
+    NHIF: {salary.nhif}
+    Net Salary: {salary.netSalary};
 });
